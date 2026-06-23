@@ -1,0 +1,26 @@
+<EasyInstall>
+  <Name>Bigger Arabians Redux</Name>
+  <Author>Mustafa</Author>
+  <Version>1.0</Version>
+  <Link></Link>
+  <Metadata>Increases the size (scale 1.025) of all Arabian horse coats. Arabian-only alternative to Bigger Horses.</Metadata>
+  <Resources>
+    <Resource>
+      <FileReplacement>
+        <GamePath>update:/x64/packs/base/data/metapeds/metapeds/a_c_horse_arabian_grey.ymt</GamePath>
+        <FilePath>a_c_horse_arabian_grey.ymt</FilePath>
+      </FileReplacement>
+      <FileReplacement>
+        <GamePath>update:/x64/packs/base/data/metapeds/metapeds/a_c_horse_arabian_redchestnut.ymt</GamePath>
+        <FilePath>a_c_horse_arabian_redchestnut.ymt</FilePath>
+      </FileReplacement>
+      <FileReplacement>
+        <GamePath>update:/x64/packs/base/data/metapeds/metapeds/a_c_horse_arabian_black.ymt</GamePath>
+        <FilePath>a_c_horse_arabian_black.ymt</FilePath>
+      </FileReplacement>
+      <FileReplacement>
+        <GamePath>update:/x64/packs/base/data/metapeds/metapeds/a_c_horse_arabian_warpedbrindle_pc.ymt</GamePath>
+        <FilePath>a_c_horse_arabian_warpedbrindle_pc.ymt</FilePath>
+      </FileReplacement>
+      <FileReplacement>
+        <GamePath>upda
